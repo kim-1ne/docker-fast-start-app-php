@@ -1,0 +1,22 @@
+app/*
+
+!app/public/index.php.example
+
+.env
+.env.local
+.env.*.local
+docker-compose.override.yml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
